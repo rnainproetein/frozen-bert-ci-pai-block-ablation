@@ -1,0 +1,10 @@
+# Python 3.10.22 was used for local validation.
+# On HPC, install a torch build compatible with the cluster CUDA version first.
+torch==2.14.1
+transformers==5.20.2
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+pypinyin==0.55.0
+tqdm==4.70.1
+modelscope==1.40.3
