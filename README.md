@@ -1,19 +1,32 @@
-# Input-Dependent Layer-Block Sensitivity in Frozen BERT: A Controlled Ablation Study on Chinese Ci-Pai Classification
+### Dataset reference
 
-This repository contains the code, processed data, result summaries, and analysis artifacts for the DSAA 2012 Deep Learning course project:
+The processed ci-pai data is derived from the MIT-licensed `chinese-poetry/chinese-poetry` project. The original classical Chinese poetry texts are in the public domain. We do not claim additional copyright over the processed data beyond the arrangement and formatting necessary for research reproduction. The data is provided for academic research purposes.
 
-> **Input-Dependent Layer-Block Sensitivity in Frozen BERT: A Controlled Ablation Study on Chinese Ci-Pai Classification**  
-> `<Your Name>`  
-> The Hong Kong University of Science and Technology (Guangzhou)  
-> `<your.email@connect.hkust-gz.edu.cn>`
+```bibtex
+@misc{chinese_poetry,
+  title        = {chinese-poetry: The most comprehensive database of Chinese poetry},
+  author       = {{chinese-poetry contributors}},
+  howpublished = {\url{https://github.com/chinese-poetry/chinese-poetry}},
+  note         = {MIT License; accessed 2026},
+  year         = {2026}
+}
+```
 
-## Overview
+### Model reference
+```bibtex
+@inproceedings{devlin2019bert,
+  title     = {{BERT}: Pre-training of Deep Bidirectional Transformers for Language Understanding},
+  author    = {Devlin, Jacob and Chang, Ming-Wei and Lee, Kenton and Toutanova, Kristina},
+  booktitle = {Proceedings of NAACL-HLT},
+  pages     = {4171--4186},
+  year      = {2019}
+}
 
-We study how the task behavior of a frozen Transformer depends jointly on input representation and layer position. Using Chinese ci-pai classification, we compare **5 controlled inputs** and **7 block-bypass conditions** under fixed data splits and a common linear-head protocol, yielding **105 runs** (5 inputs × 7 conditions × 3 seeds).
-
-The main findings are:
-
-- Removing L9–12 lowers Macro-F1 in all 15 input-by-seed paired comparisons.
-- Retaining only L9–12 improves Macro-F1 in all 15 paired comparisons.
-- The best configuration, **S with L5–8 bypassed**, reaches **0.6669 ± 0.0350** Macro-F1, but remains below the S logistic-regression baseline at **0.8072**.
-- These results characterize task behavior under modified computation paths, not universal layer usefulness, and are scoped to the present dataset and frozen-backbone setting.
+@article{cui2021chinesebert,
+  title   = {Pre-Training with Whole Word Masking for Chinese {BERT}},
+  author  = {Cui, Yiming and Che, Wanxiang and Liu, Ting and Qin, Bing and Yang, Ziqing},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  volume  = {29},
+  pages   = {3504--3514},
+  year    = {2021}
+}
